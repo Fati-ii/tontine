@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer components {
+  /* Modèle de carte blanche */
+  .tontine-card {
+    @apply bg-white p-6 rounded-xl border border-slate-200 shadow-sm transition-shadow;
+  }
+
+  /* Modèle de champ de saisie */
+  .tontine-input {
+    @apply w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all bg-white;
+  }
+
+  /* Modèle de bouton bleu */
+  .tontine-btn-blue {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors active:scale-95 cursor-pointer;
+  }
+  
+  /* Titre de section */
+  .tontine-title {
+    @apply text-xl font-bold mb-4 text-blue-700 tracking-tight;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased;
+  }
+}
