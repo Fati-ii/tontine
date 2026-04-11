@@ -1,6 +1,9 @@
 # Gestion de Tontines - Full Stack
 
 Une application moderne et intuitive pour la gestion de groupes d'épargne (Tontines).
+## Presentation du projet
+https://youtu.be/F8Y9M-0rkYw
+
 
 ## Fonctionnalités
 - **Gestion des membres** : Ajout, suppression et liste des participants.
