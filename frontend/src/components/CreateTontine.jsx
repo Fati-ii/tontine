@@ -43,7 +43,7 @@ function CreateTontine() {
               type="text" required 
               value={nom} onChange={e => setNom(e.target.value)}
               className="tontine-input py-3" 
-              placeholder="Ex : Tontine de l'Amitié" 
+              placeholder="Tontine du dimanche" 
             />
           </div>
           <div>
@@ -52,7 +52,7 @@ function CreateTontine() {
               type="number" required 
               value={montant} onChange={e => setMontant(e.target.value)}
               className="tontine-input py-3" 
-              placeholder="Ex : 50000" 
+              placeholder="50000" 
             />
           </div>
           <div>

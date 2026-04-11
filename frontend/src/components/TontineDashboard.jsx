@@ -25,7 +25,7 @@ function TontineDashboard() {
         <h2 className="text-2xl font-bold text-slate-800 tracking-tight">Tableau de Bord</h2>
       </div>
 
-      {/* 5. Tableau Récapitulatif (KPIs) */}
+      {/* 5. Tableau Récapitulatif*/}
       <SummaryBoard tontineId={id} members={members} />
 
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
